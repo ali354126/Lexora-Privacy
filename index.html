@@ -1,0 +1,854 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Official privacy policy for Lexora Dictionary.">
+
+    <title>Lexora — Privacy Policy</title>
+
+    <style>
+        :root {
+            color-scheme: light;
+            --background: #f8efe2;
+            --card: #fff9ef;
+            --accent: #93471f;
+            --text: #30231c;
+            --muted: #6d594b;
+            --border: #ddcbb6;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont,
+                         "Segoe UI", Arial, sans-serif;
+            line-height: 1.75;
+        }
+
+        main {
+            max-width: 850px;
+            margin: auto;
+            padding: 30px 18px;
+        }
+
+        header {
+            text-align: center;
+            padding: 15px 0 30px;
+        }
+
+        .mascot {
+    width: 110px;
+    height: auto;
+    border-radius: 24px;
+}
+        .brand {
+            font-size: 38px;
+            font-weight: 750;
+            margin: 0;
+            color: var(--accent);
+        }
+
+        .subtitle {
+            color: var(--muted);
+            margin: 4px 0 20px;
+        }
+
+        .languages {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        button {
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--card);
+            color: var(--text);
+            padding: 10px 22px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button.active {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+
+        article {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 30px;
+            box-shadow: 0 8px 30px #59351b12;
+        }
+
+        h1 {
+            font-size: 28px;
+            line-height: 1.3;
+            margin-top: 0;
+        }
+
+        h2 {
+            font-size: 19px;
+            color: var(--accent);
+            margin-top: 30px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border);
+        }
+
+        p, li {
+            font-size: 15px;
+        }
+
+        a {
+            color: var(--accent);
+            overflow-wrap: anywhere;
+        }
+
+        .date {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .summary {
+            background: var(--background);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 18px;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            padding: 25px 0;
+            font-size: 13px;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        @media (max-width: 600px) {
+            article {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+
+    <header>
+        <img src="mascot.webp"
+             class="mascot"
+             alt="Lexora mascot">
+
+        <div class="brand">Lexora</div>
+
+        <p class="subtitle" id="subtitle">
+            English–Turkish Dictionary & Reader
+        </p>
+
+        <div class="languages">
+            <button id="en-button"
+                    class="active"
+                    aria-pressed="true"
+                    onclick="setLanguage('en')">
+                🇬🇧 English
+            </button>
+
+            <button id="tr-button"
+                    aria-pressed="false"
+                    onclick="setLanguage('tr')">
+                🇹🇷 Türkçe
+            </button>
+        </div>
+    </header>
+
+    <!-- ENGLISH PRIVACY POLICY -->
+
+    <article id="policy-en" lang="en">
+
+        <h1>Privacy Policy</h1>
+
+        <p class="date">
+            Last updated: December 16, 2026
+        </p>
+
+        <div class="summary">
+            Lexora is designed to provide an offline-first
+            dictionary and reading experience without
+            mandatory user registration, advertising,
+            developer-operated analytics or a personal-data
+            collection server.
+        </div>
+
+        <h2>1. Scope</h2>
+
+        <p>
+            This Privacy Policy explains how information
+            is handled when you use the Lexora mobile
+            application and this privacy policy website.
+        </p>
+
+        <h2>2. Information stored on your device</h2>
+
+        <p>
+            Lexora stores information locally to provide
+            its dictionary, reading and browsing features.
+            This may include:
+        </p>
+
+        <ul>
+            <li>Saved dictionary words and favourites.</li>
+            <li>Dictionary search history.</li>
+            <li>Imported PDF and EPUB documents.</li>
+            <li>Reading progress and current reading content.</li>
+            <li>Language and appearance preferences.</li>
+            <li>Browser shortcuts and homepage settings.</li>
+        </ul>
+
+        <p>
+            Lexora does not intentionally upload this
+            locally stored information to a server
+            operated by its developer.
+        </p>
+
+        <p>
+            Device backups and operating system services
+            may handle application data according to
+            your device settings and Apple's policies.
+        </p>
+
+        <h2>3. Offline dictionary and document reader</h2>
+
+        <p>
+            Offline dictionary searches and supported
+            PDF and EPUB document processing take place
+            on your device.
+        </p>
+
+        <p>
+            Imported documents are not uploaded to a
+            developer-operated server. Optional online
+            dictionary lookups and external services are
+            described separately below.
+        </p>
+
+        <h2>4. Online dictionary services</h2>
+
+        <p>
+            Lexora may request supplementary English
+            definitions from FreeDictionaryAPI when
+            online dictionary functionality is used.
+        </p>
+
+        <p>
+            The requested word is transmitted to this
+            external service. The service and its
+            infrastructure may receive your IP address
+            and standard network request information.
+        </p>
+
+        <p>
+            External services operate independently
+            and may apply their own data handling
+            and retention practices.
+        </p>
+
+        <p>
+            Service website:
+            <a href="https://freedictionaryapi.com/"
+               target="_blank" rel="noopener noreferrer">
+                FreeDictionaryAPI
+            </a>
+        </p>
+
+        <h2>5. Translation and pronunciation</h2>
+
+        <p>
+            Lexora uses Apple's native translation
+            framework and system speech synthesis
+            functionality for supported translation
+            and pronunciation features.
+        </p>
+
+        <p>
+            Offline translation requires compatible
+            downloaded language resources. Availability
+            depends on your device, operating system
+            and installed languages.
+        </p>
+
+        <p>
+            Apple system services may handle information
+            according to your device configuration
+            and Apple's privacy practices.
+        </p>
+
+        <p>
+            <a href="https://www.apple.com/legal/privacy/"
+               target="_blank" rel="noopener noreferrer">
+                Apple Privacy Policy
+            </a>
+        </p>
+
+        <h2>6. Built-in web browser</h2>
+
+        <p>
+            Lexora includes a web browser using
+            Apple's WebKit technology.
+        </p>
+
+        <p>
+            When you visit websites, those websites
+            may receive your IP address, browser
+            information, search queries and other
+            information you choose to provide.
+        </p>
+
+        <p>
+            Websites may use cookies, local storage,
+            advertising and tracking technologies.
+            WebKit may retain website data on your device.
+        </p>
+
+        <p>
+            Google is used as the default search provider.
+            Search queries submitted through the browser
+            may be transmitted to Google.
+        </p>
+
+        <p>
+            Lexora's developer does not operate these
+            external websites and does not control
+            their privacy practices.
+        </p>
+
+        <p>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+                Google Privacy Policy
+            </a>
+        </p>
+
+        <h2>7. Purchases and free trial</h2>
+
+        <p>
+            Lexora uses Apple's StoreKit framework
+            to manage its free trial, lifetime purchase
+            and purchase restoration functionality.
+        </p>
+
+        <p>
+            Apple processes payment and App Store
+            account information. Lexora's developer
+            does not directly receive your payment card
+            details or Apple Account password.
+        </p>
+
+        <p>
+            Lexora uses purchase entitlement information,
+            product identifiers and relevant transaction
+            dates to determine application access.
+        </p>
+
+        <h2>8. Advertising and analytics</h2>
+
+        <p>
+            Lexora does not integrate advertising SDKs,
+            developer-operated analytics services or
+            cross-app advertising tracking.
+        </p>
+
+        <p>
+            External websites accessed through the
+            built-in browser may independently display
+            advertising or use tracking technologies.
+        </p>
+
+        <h2>9. Support communications</h2>
+
+        <p>
+            If you contact Lexora by email, your email
+            address, message and any information you
+            voluntarily provide may be processed to
+            respond to your enquiry, investigate issues
+            and provide support.
+        </p>
+
+        <p>
+            Support information is retained as reasonably
+            necessary for these purposes and applicable
+            legal obligations.
+        </p>
+
+        <h2>10. Data retention and deletion</h2>
+
+        <p>
+            Locally stored application information
+            generally remains on your device until
+            you remove it using available application
+            controls or delete the application.
+        </p>
+
+        <p>
+            Device backups, restored purchases and
+            information held by external services
+            may be retained separately.
+        </p>
+
+        <p>
+            You may contact us to request access,
+            correction or deletion of personal
+            information held by the developer,
+            subject to applicable law.
+        </p>
+
+        <h2>11. Children's privacy</h2>
+
+        <p>
+            Lexora does not require users to create
+            an account or submit personal information
+            to use its offline dictionary.
+        </p>
+
+        <p>
+            The built-in browser can access external
+            websites. Parents and guardians should
+            supervise children's internet access
+            as appropriate.
+        </p>
+
+        <h2>12. Privacy policy website</h2>
+
+        <p>
+            This website is hosted using GitHub Pages.
+            GitHub may process IP addresses and standard
+            technical information when delivering
+            the website.
+        </p>
+
+        <p>
+            This website does not intentionally use
+            advertising cookies or analytics scripts.
+        </p>
+
+        <p>
+            <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+               target="_blank" rel="noopener noreferrer">
+                GitHub Privacy Statement
+            </a>
+        </p>
+
+        <h2>13. Changes to this policy</h2>
+
+        <p>
+            This policy may be updated to reflect
+            changes to Lexora, its external services
+            or applicable legal requirements.
+            The latest version will be published
+            on this website.
+        </p>
+
+        <h2>14. Contact</h2>
+
+        <p>
+            For privacy questions, support requests
+            or requests concerning your personal
+            information, contact the Lexora developer:
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:lexora.dictionary@gmail.com">
+                lexora.dictionary@gmail.com
+            </a>
+        </p>
+
+    </article>
+
+    <!-- TURKISH PRIVACY POLICY -->
+
+    <article id="policy-tr" lang="tr" hidden>
+
+        <h1>Gizlilik Politikası</h1>
+
+        <p class="date">
+            Son güncelleme: 16 Aralık 2026
+        </p>
+
+        <div class="summary">
+            Lexora, zorunlu kullanıcı kaydı, reklam,
+            geliştirici tarafından işletilen analiz
+            hizmetleri veya kişisel veri toplama sunucusu
+            olmadan, çevrimdışı kullanıma öncelik veren
+            bir sözlük ve okuma deneyimi sunmak üzere
+            tasarlanmıştır.
+        </div>
+
+        <h2>1. Kapsam</h2>
+
+        <p>
+            Bu Gizlilik Politikası, Lexora mobil
+            uygulamasını ve bu gizlilik politikası
+            internet sitesini kullanırken bilgilerin
+            nasıl işlendiğini açıklar.
+        </p>
+
+        <h2>2. Cihazınızda saklanan bilgiler</h2>
+
+        <p>
+            Lexora, sözlük, okuma ve internet tarayıcısı
+            özelliklerini sunmak için bazı bilgileri
+            cihazınızda yerel olarak saklar.
+            Bu bilgiler şunları içerebilir:
+        </p>
+
+        <ul>
+            <li>Kaydedilen kelimeler ve favoriler.</li>
+            <li>Sözlük arama geçmişi.</li>
+            <li>İçe aktarılan PDF ve EPUB belgeleri.</li>
+            <li>Okuma ilerlemesi ve mevcut okuma içeriği.</li>
+            <li>Dil ve görünüm tercihleri.</li>
+            <li>Tarayıcı kısayolları ve ana sayfa ayarları.</li>
+        </ul>
+
+        <p>
+            Lexora, yerel olarak saklanan bu bilgileri
+            geliştiricisi tarafından işletilen bir
+            sunucuya bilerek yüklemez.
+        </p>
+
+        <p>
+            Cihaz yedeklemeleri ve işletim sistemi
+            hizmetleri, uygulama verilerini cihaz
+            ayarlarınıza ve Apple'ın politikalarına
+            göre işleyebilir.
+        </p>
+
+        <h2>3. Çevrimdışı sözlük ve belge okuyucu</h2>
+
+        <p>
+            Çevrimdışı sözlük aramaları ve desteklenen
+            PDF ve EPUB belgelerinin işlenmesi
+            cihazınızda gerçekleştirilir.
+        </p>
+
+        <p>
+            İçe aktarılan belgeler, geliştirici tarafından
+            işletilen bir sunucuya yüklenmez.
+            İsteğe bağlı çevrimiçi sözlük sorguları
+            ve harici hizmetler aşağıda ayrıca açıklanmıştır.
+        </p>
+
+        <h2>4. Çevrimiçi sözlük hizmetleri</h2>
+
+        <p>
+            Çevrimiçi sözlük özelliği kullanıldığında
+            Lexora, FreeDictionaryAPI hizmetinden ek
+            İngilizce kelime tanımları isteyebilir.
+        </p>
+
+        <p>
+            Sorgulanan kelime bu harici hizmete iletilir.
+            Hizmet ve altyapısı, IP adresinizi ve
+            standart ağ isteği bilgilerini alabilir.
+        </p>
+
+        <p>
+            Harici hizmetler bağımsız olarak çalışır
+            ve kendi veri işleme ve saklama
+            uygulamalarına sahip olabilir.
+        </p>
+
+        <p>
+            Hizmetin internet sitesi:
+            <a href="https://freedictionaryapi.com/"
+               target="_blank" rel="noopener noreferrer">
+                FreeDictionaryAPI
+            </a>
+        </p>
+
+        <h2>5. Çeviri ve telaffuz</h2>
+
+        <p>
+            Lexora, desteklenen çeviri ve telaffuz
+            özellikleri için Apple'ın yerleşik
+            çeviri altyapısını ve sistem seslendirme
+            özelliklerini kullanır.
+        </p>
+
+        <p>
+            Çevrimdışı çeviri için uyumlu dil
+            kaynaklarının indirilmiş olması gerekir.
+            Kullanılabilirlik cihazınıza, işletim
+            sisteminize ve yüklü dillere bağlıdır.
+        </p>
+
+        <p>
+            Apple sistem hizmetleri, bilgileri cihaz
+            yapılandırmanıza ve Apple'ın gizlilik
+            uygulamalarına göre işleyebilir.
+        </p>
+
+        <p>
+            <a href="https://www.apple.com/legal/privacy/"
+               target="_blank" rel="noopener noreferrer">
+                Apple Gizlilik Politikası
+            </a>
+        </p>
+
+        <h2>6. Yerleşik internet tarayıcısı</h2>
+
+        <p>
+            Lexora, Apple'ın WebKit teknolojisini
+            kullanan bir internet tarayıcısı içerir.
+        </p>
+
+        <p>
+            İnternet sitelerini ziyaret ettiğinizde
+            bu siteler IP adresinizi, tarayıcı
+            bilgilerinizi, arama sorgularınızı ve
+            paylaşmayı seçtiğiniz diğer bilgileri alabilir.
+        </p>
+
+        <p>
+            İnternet siteleri çerezler, yerel depolama,
+            reklam ve takip teknolojileri kullanabilir.
+            WebKit, internet sitesi verilerini
+            cihazınızda saklayabilir.
+        </p>
+
+        <p>
+            Google varsayılan arama sağlayıcısıdır.
+            Tarayıcı üzerinden gönderilen arama
+            sorguları Google'a iletilebilir.
+        </p>
+
+        <p>
+            Lexora geliştiricisi bu harici internet
+            sitelerini işletmez ve gizlilik
+            uygulamalarını kontrol etmez.
+        </p>
+
+        <p>
+            <a href="https://policies.google.com/privacy"
+               target="_blank" rel="noopener noreferrer">
+                Google Gizlilik Politikası
+            </a>
+        </p>
+
+        <h2>7. Satın alma ve ücretsiz deneme</h2>
+
+        <p>
+            Lexora, ücretsiz deneme, ömür boyu
+            kullanım hakkı satın alma ve satın
+            alımları geri yükleme işlemleri için
+            Apple'ın StoreKit altyapısını kullanır.
+        </p>
+
+        <p>
+            Ödeme ve App Store hesap bilgileri
+            Apple tarafından işlenir. Lexora
+            geliştiricisi ödeme kartı bilgilerinizi
+            veya Apple Hesabı parolanızı doğrudan almaz.
+        </p>
+
+        <p>
+            Lexora, uygulamaya erişim durumunu
+            belirlemek için satın alma haklarına
+            ilişkin bilgileri, ürün tanımlayıcılarını
+            ve ilgili işlem tarihlerini kullanır.
+        </p>
+
+        <h2>8. Reklam ve analiz hizmetleri</h2>
+
+        <p>
+            Lexora, reklam SDK'ları, geliştirici
+            tarafından işletilen analiz hizmetleri
+            veya uygulamalar arası reklam takibi içermez.
+        </p>
+
+        <p>
+            Yerleşik tarayıcı üzerinden erişilen
+            harici internet siteleri bağımsız olarak
+            reklam gösterebilir veya takip
+            teknolojileri kullanabilir.
+        </p>
+
+        <h2>9. Destek iletişimi</h2>
+
+        <p>
+            Lexora ile e-posta yoluyla iletişim
+            kurduğunuzda e-posta adresiniz, mesajınız
+            ve gönüllü olarak sağladığınız bilgiler;
+            talebinizi yanıtlamak, sorunları incelemek
+            ve destek sağlamak amacıyla işlenebilir.
+        </p>
+
+        <p>
+            Destek bilgileri, bu amaçlar ve geçerli
+            yasal yükümlülükler için makul ölçüde
+            gerekli olduğu sürece saklanır.
+        </p>
+
+        <h2>10. Verilerin saklanması ve silinmesi</h2>
+
+        <p>
+            Yerel olarak saklanan uygulama bilgileri,
+            mevcut uygulama kontrolleri aracılığıyla
+            silinene veya uygulama cihazınızdan
+            kaldırılana kadar genellikle cihazınızda kalır.
+        </p>
+
+        <p>
+            Cihaz yedeklemeleri, geri yüklenen satın
+            alma bilgileri ve harici hizmetlerin
+            sakladığı bilgiler ayrı olarak tutulabilir.
+        </p>
+
+        <p>
+            Geçerli mevzuat kapsamında, geliştiricinin
+            elinde bulunan kişisel bilgilerinize
+            erişmek, bunları düzeltmek veya silinmesini
+            talep etmek için bizimle iletişime geçebilirsiniz.
+        </p>
+
+        <h2>11. Çocukların gizliliği</h2>
+
+        <p>
+            Lexora, çevrimdışı sözlüğün kullanılması
+            için kullanıcı hesabı oluşturulmasını
+            veya kişisel bilgi gönderilmesini
+            zorunlu tutmaz.
+        </p>
+
+        <p>
+            Yerleşik tarayıcı harici internet
+            sitelerine erişebilir. Ebeveynler ve
+            vasiler, çocukların internet kullanımını
+            uygun şekilde denetlemelidir.
+        </p>
+
+        <h2>12. Gizlilik politikası internet sitesi</h2>
+
+        <p>
+            Bu internet sitesi GitHub Pages
+            aracılığıyla barındırılmaktadır.
+            GitHub, internet sitesini sunarken
+            IP adreslerini ve standart teknik
+            bilgileri işleyebilir.
+        </p>
+
+        <p>
+            Bu internet sitesi bilerek reklam
+            çerezleri veya analiz betikleri kullanmaz.
+        </p>
+
+        <p>
+            <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+               target="_blank" rel="noopener noreferrer">
+                GitHub Gizlilik Bildirimi
+            </a>
+        </p>
+
+        <h2>13. Politika değişiklikleri</h2>
+
+        <p>
+            Bu politika, Lexora'daki, harici
+            hizmetlerdeki veya geçerli yasal
+            gerekliliklerdeki değişiklikleri
+            yansıtmak üzere güncellenebilir.
+            Güncel sürüm bu internet sitesinde
+            yayımlanacaktır.
+        </p>
+
+        <h2>14. İletişim</h2>
+
+        <p>
+            Gizlilik soruları, destek talepleri
+            veya kişisel bilgilerinize ilişkin
+            talepleriniz için Lexora geliştiricisiyle
+            iletişime geçebilirsiniz:
+        </p>
+
+        <p>
+            <strong>E-posta:</strong>
+            <a href="mailto:lexora.dictionary@gmail.com">
+                lexora.dictionary@gmail.com
+            </a>
+        </p>
+
+    </article>
+
+    <footer>
+        © 2026 Lexora
+    </footer>
+
+</main>
+
+<script>
+    function setLanguage(language) {
+
+        const turkish = language === "tr";
+
+        document.documentElement.lang =
+            turkish ? "tr" : "en";
+
+        document.getElementById("policy-en").hidden =
+            turkish;
+
+        document.getElementById("policy-tr").hidden =
+            !turkish;
+
+        document.getElementById("en-button")
+            .classList.toggle("active", !turkish);
+
+        document.getElementById("tr-button")
+            .classList.toggle("active", turkish);
+
+        document.getElementById("en-button")
+            .setAttribute("aria-pressed", String(!turkish));
+
+        document.getElementById("tr-button")
+            .setAttribute("aria-pressed", String(turkish));
+
+        document.getElementById("subtitle").textContent =
+            turkish
+                ? "İngilizce–Türkçe Sözlük ve Okuyucu"
+                : "English–Turkish Dictionary & Reader";
+
+        document.title = turkish
+            ? "Lexora — Gizlilik Politikası"
+            : "Lexora — Privacy Policy";
+    }
+
+    const requestedLanguage =
+        new URLSearchParams(window.location.search)
+            .get("lang");
+
+    setLanguage(
+        requestedLanguage === "tr" ? "tr" : "en"
+    );
+</script>
+
+</body>
+</html>
