@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lexora – Support & Destek</title>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: #f5efe1;
+    color: #30251c;
+    font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    line-height: 1.7;
+  }
+
+  main {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px 20px;
+  }
+
+  header {
+    text-align: center;
+    padding: 25px 0;
+  }
+
+  .mascot {
+    width: 130px;
+    border-radius: 28px;
+  }
+
+  h1 {
+    font-size: 44px;
+    color: #91451f;
+    margin: 10px 0;
+  }
+
+  h2 {
+    color: #91451f;
+  }
+
+  .card {
+    background: #fffaf0;
+    border: 1px solid #d9c9b5;
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 20px;
+  }
+
+  button, .contact {
+    display: inline-block;
+    background: #91451f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  a {
+    color: #91451f;
+  }
+
+  details {
+    padding: 15px 0;
+    border-bottom: 1px solid #e2d6c6;
+  }
+
+  details:last-child {
+    border-bottom: none;
+  }
+
+  summary {
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 14px;
+    padding: 20px;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <img src="mascot.webp" class="mascot" alt="Lexora mascot">
+  <h1>Lexora.</h1>
+  <button onclick="setLanguage('en')">English</button>
+  <button onclick="setLanguage('tr')">Türkçe</button>
+</header>
+
+<section id="en">
+
+<div class="card">
+  <h2>Lexora Support</h2>
+  <p>Your language companion.</p>
+  <p>Need help with Lexora? Contact us for technical
+  support, questions, suggestions or bug reports.</p>
+
+  <a class="contact"
+     href="mailto:lexora.dictionary@gmail.com">
+     Contact Support
+  </a>
+
+  <p>lexora.dictionary@gmail.com</p>
+
+  <p>When reporting a problem, please include your
+  device model, iOS version, Lexora version and
+  a description of the issue.</p>
+</div>
+
+<div class="card">
+  <h2>Frequently Asked Questions</h2>
+
+  <details>
+    <summary>Does Lexora work offline?</summary>
+    <p>Yes. The English–Turkish dictionary works
+    without an internet connection. Web browsing
+    and certain translation features may require
+    internet access or downloaded language resources.</p>
+  </details>
+
+  <details>
+    <summary>How does the free trial work?</summary>
+    <p>Lexora offers 14 days of free access.
+    The trial does not automatically renew
+    or charge you.</p>
+  </details>
+
+  <details>
+    <summary>Is there a subscription?</summary>
+    <p>No. Lifetime access is available through
+    a single in-app purchase. There are no
+    recurring subscription fees or advertisements.</p>
+  </details>
+
+  <details>
+    <summary>How do I restore my purchase?</summary>
+    <p>Open About &amp; Licenses and select
+    Restore purchases. Make sure you are using
+    the Apple Account associated with your purchase
+    and have an internet connection.</p>
+  </details>
+
+  <details>
+    <summary>How do I import books?</summary>
+    <p>Open the Library section in Lexora and use
+    the import option to select a PDF or EPUB file
+    from the Files app.</p>
+  </details>
+
+  <details>
+    <summary>How do I request a refund?</summary>
+    <p>App Store purchases and refunds are managed
+    by Apple. Visit
+    <a href="https://reportaproblem.apple.com/">
+    reportaproblem.apple.com</a>
+    to submit a refund request.</p>
+  </details>
+
+  <details>
+    <summary>Where can I find licensing information?</summary>
+    <p>Dictionary data attribution and licensing
+    information are available in the About &amp;
+    Licenses section of Lexora.</p>
+  </details>
+</div>
+
+<div class="card">
+  <h2>Privacy</h2>
+  <p>Read our privacy policy to learn more about
+  how Lexora handles your information.</p>
+  <a href="index.html">Privacy Policy</a>
+</div>
+
+</section>
+
+<section id="tr" hidden>
+
+<div class="card">
+  <h2>Lexora Destek</h2>
+  <p>Dil öğrenme arkadaşınız.</p>
+  <p>Lexora ile ilgili teknik destek, sorularınız,
+  önerileriniz veya hata bildirimleriniz için
+  bizimle iletişime geçebilirsiniz.</p>
+
+  <a class="contact"
+     href="mailto:lexora.dictionary@gmail.com">
+     Destek ile İletişime Geç
+  </a>
+
+  <p>lexora.dictionary@gmail.com</p>
+
+  <p>Bir sorun bildirirken cihaz modelinizi,
+  iOS sürümünüzü, Lexora sürümünü ve
+  yaşadığınız sorunun açıklamasını belirtiniz.</p>
+</div>
+
+<div class="card">
+  <h2>Sıkça Sorulan Sorular</h2>
+
+  <details>
+    <summary>Lexora çevrimdışı çalışır mı?</summary>
+    <p>Evet. İngilizce–Türkçe sözlük internet
+    bağlantısı olmadan çalışır. Web tarayıcısı
+    ve bazı çeviri özellikleri internet bağlantısı
+    veya indirilmiş dil paketleri gerektirebilir.</p>
+  </details>
+
+  <details>
+    <summary>Ücretsiz deneme nasıl çalışır?</summary>
+    <p>Lexora 14 gün ücretsiz erişim sunar.
+    Deneme süresi otomatik olarak yenilenmez
+    ve ücret tahsil edilmez.</p>
+  </details>
+
+  <details>
+    <summary>Abonelik gerekiyor mu?</summary>
+    <p>Hayır. Tek seferlik uygulama içi satın alma
+    ile ömür boyu erişim sağlanır. Abonelik
+    ücreti veya reklam bulunmaz.</p>
+  </details>
+
+  <details>
+    <summary>Satın almamı nasıl geri yüklerim?</summary>
+    <p>Hakkında ve Lisanslar bölümünü açarak
+    satın almaları geri yükleme seçeneğini kullanın.
+    Satın alma işlemini gerçekleştirdiğiniz Apple
+    hesabını kullandığınızdan ve internet
+    bağlantınızın olduğundan emin olun.</p>
+  </details>
+
+  <details>
+    <summary>Nasıl kitap ekleyebilirim?</summary>
+    <p>Lexora'nın Kütüphane bölümünü açın.
+    İçe aktarma seçeneğini kullanarak Dosyalar
+    uygulamasından PDF veya EPUB dosyanızı seçin.</p>
+  </details>
+
+  <details>
+    <summary>Nasıl ücret iadesi talep edebilirim?</summary>
+    <p>App Store satın alma ve iade işlemleri
+    Apple tarafından yönetilir.
+    <a href="https://reportaproblem.apple.com/">
+    reportaproblem.apple.com</a>
+    adresinden iade talebinde bulunabilirsiniz.</p>
+  </details>
+
+  <details>
+    <summary>Lisans bilgilerine nasıl ulaşabilirim?</summary>
+    <p>Sözlük verilerinin kaynak ve lisans bilgilerine
+    Lexora'nın Hakkında ve Lisanslar bölümünden
+    ulaşabilirsiniz.</p>
+  </details>
+</div>
+
+<div class="card">
+  <h2>Gizlilik</h2>
+  <p>Lexora'nın bilgilerinizi nasıl işlediğini
+  öğrenmek için gizlilik politikamızı inceleyebilirsiniz.</p>
+  <a href="index.html">Gizlilik Politikası</a>
+</div>
+
+</section>
+
+<footer>
+  © 2026 Lexora · Ali Can Baysa
+</footer>
+
+</main>
+
+<script>
+function setLanguage(lang) {
+  document.getElementById('en').hidden = lang !== 'en';
+  document.getElementById('tr').hidden = lang !== 'tr';
+  document.documentElement.lang = lang;
+}
+
+if (navigator.language.toLowerCase().startsWith('tr')) {
+  setLanguage('tr');
+}
+</script>
+
+</body>
+</html>
